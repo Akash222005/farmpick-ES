@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Cart – FarmPick</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+
+
+    
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body onload="requireLogin(); loadCart();">
+
+   
+    <header>
+    <div class="logo">Farm<span>Pick</span></div>
+
+    <nav>
+    <a href="index.html">Home</a>
+    <a href="products.html">Products</a>
+
+    
+    <a href="cart.html" class="cart-link">
+        Cart <span id="cartCount" class="cart-badge">0</span>
+    </a>
+
+    
+    <a href="orders.html" id="ordersLink" style="display:none;">
+        My Orders
+    </a>
+</nav>
+
+
+    <div id="userBox"></div>
+</header>
+
+
+   
+    <div class="cart-container">
+        <h2>My Cart</h2>
+
+        
+        <div id="cartItems"></div>
+
+        
+        <div class="total-box">
+            Total: ₹<span id="total">0</span>
+        </div>
+
+        <button class="checkout-btn" onclick="window.location.href='checkout.html'">
+            Proceed to Checkout
+        </button>
+    </div>
+    
+   
+<div class="chat-btn" onclick="toggleChat()">💬</div>
+
+
+<div class="chat-box" id="chatBox">
+    <div class="chat-header">
+        FarmPick Support
+        <span onclick="toggleChat()">✖</span>
+    </div>
+
+    <div class="chat-body" id="chatBody">
+        <div class="msg bot">Hi 👋 How can I help you?</div>
+    </div>
+
+    <div class="chat-input">
+        <input type="text" id="chatInput" placeholder="Type your message...">
+        <button onclick="sendMessage()">Send</button>
+    </div>
+</div>
+
+     
+
+    <footer>
+        © 2026 FarmPick. Freshness You Can Trust.
+    </footer>
+    
+
+    
+    <script src="script.js"></script>
+</body>
+</html>

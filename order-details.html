@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Order Details – FarmPick</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+
+
+    
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body onload="requireLogin()">
+
+    
+    <header>
+    <div class="logo">Farm<span>Pick</span></div>
+
+    <nav>
+    <a href="index.html">Home</a>
+    <a href="products.html">Products</a>
+
+   
+    <a href="cart.html" class="cart-link">
+        Cart <span id="cartCount" class="cart-badge">0</span>
+    </a>
+
+    
+    <a href="orders.html" id="ordersLink" style="display:none;">
+        My Orders
+    </a>
+</nav>
+
+
+    <div id="userBox"></div>
+</header>
+
+
+    
+    <div class="details-container">
+        <h2>Order Details</h2>
+
+        
+        <div class="card">
+            <div class="info-row">
+                <span>Order ID</span>
+                <span>#FP10245</span>
+            </div>
+            <div class="info-row">
+                <span>Order Date</span>
+                <span>02 Feb 2026</span>
+            </div>
+            <div class="info-row">
+                <span>Payment Method</span>
+                <span>Cash on Delivery</span>
+            </div>
+            <div class="info-row">
+                <span>Status</span>
+                <span class="status">Delivered</span>
+            </div>
+        </div>
+
+        
+        <div class="card">
+            <h3 style="margin-bottom:15px;">Items</h3>
+
+            <div class="item">
+                <span>Fresh Tomato (1 Kg)</span>
+                <span>₹40</span>
+            </div>
+
+            <div class="item">
+                <span>Apple (2 Kg)</span>
+                <span>₹240</span>
+            </div>
+
+            <div class="item total">
+                <span>Total Paid</span>
+                <span>₹300</span>
+            </div>
+        </div>
+
+        
+        <div class="card address">
+            <h3 style="margin-bottom:10px;">Delivery Address</h3>
+            <p>
+                Akash<br>
+                Evolute Solutions<br>
+                Ekkattuthangal<br>
+                Chennai, Tamil Nadu
+            </p>
+        </div>
+       
+<div class="card map-card">
+    <h3>Delivery Location</h3>
+
+    <div class="map-wrapper">
+       <iframe
+  src="https://www.google.com/maps?q=13.0215,80.2039&output=embed"
+  width="100%"
+  height="280"
+  style="border:0; border-radius:12px;"
+  allowfullscreen=""
+  loading="lazy">
+</iframe>
+    </div>
+
+    <p class="map-note">📍 Your order is on the way to this location</p>
+</div>
+
+
+        <a href="orders.html" class="back-btn">← Back to My Orders</a>
+    </div>
+
+    <footer>
+        © 2026 FarmPick. Freshness You Can Trust.
+    </footer>
+
+    
+    <script src="script.js"></script>
+</body>
+</html>

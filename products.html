@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Products – FarmPick</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+
+
+    
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body onload="requireLogin()">
+
+    
+    <header>
+    <div class="logo">Farm<span>Pick</span></div>
+
+    <nav>
+    <a href="index.html">Home</a>
+    <a href="products.html">Products</a>
+
+    
+    <a href="cart.html" class="cart-link">
+        Cart <span id="cartCount" class="cart-badge">0</span>
+    </a>
+
+   
+    <a href="orders.html" id="ordersLink" style="display:none;">
+        My Orders
+    </a>
+</nav>
+
+
+    <div id="userBox"></div>
+</header>
+
+<div class="category-filter">
+    <button onclick="filterProducts('all', this)" class="active">All</button>
+    <button onclick="filterProducts('vegetables', this)">Vegetables</button>
+    <button onclick="filterProducts('fruits', this)">Fruits</button>
+    <button onclick="filterProducts('dairy', this)">Dairy</button>
+    <button onclick="filterProducts('groceries', this)">Groceries</button>
+    <button onclick="filterProducts('snacks', this)">Snacks</button>
+</div>
+
+
+<div class="products-header">
+    <h2 id="categoryTitle">All Products</h2>
+
+</div>
+
+
+    
+    <div class="page-title">
+        <h2>Fresh Products</h2>
+    </div>
+
+    
+    <section class="products" id="productsList">
+
+
+        <div class="product-card">
+            <img src="images/tomato.jpg">
+            <h4>Tomato</h4>
+            <p>1 Kg</p>
+            <div class="price">
+                <span>₹120</span>
+                <button onclick="addToCart('Tomato', 120)">Add</button>
+            </div>
+        </div>
+        <div class="product-card">
+            <img src="images/onion.jpg">
+            <h4>onion</h4>
+            <p>1 Kg</p>
+            <div class="price">
+                <span>₹140</span>
+                <button onclick="addToCart('onion', 140)">Add</button>
+            </div>
+        </div>
+        <div class="product-card">
+            <img src="images/potato.jpg">
+            <h4>Potato</h4>
+            <p>1 Kg</p>
+            <div class="price">
+                <span>₹60</span>
+                <button onclick="addToCart('Potato', 60)">Add</button>
+            </div>
+        </div>
+        <div class="product-card">
+            <img src="images/carrot.jpg">
+            <h4>carrot</h4>
+            <p>1 Kg</p>
+            <div class="price">
+                <span>₹30</span>
+                <button onclick="addToCart('carrot', 30)">Add</button>
+            </div>
+        </div>
+        <div class="product-card">
+            <img src="images/beetroot.jpg">
+            <h4>Beetroot</h4>
+            <p>1 Kg</p>
+            <div class="price">
+                <span>₹50</span>
+                <button onclick="addToCart(' Beetroot', 50)">Add</button>
+            </div>
+        </div>
+
+        <div class="product-card">
+            <img src="images/apple.jpg">
+            <h4>Apple</h4>
+            <p>1 Kg</p>
+            <div class="price">
+                <span>₹120</span>
+                <button onclick="addToCart('Apple', 120)">Add</button>
+            </div>
+        </div>
+
+        <div class="product-card">
+            <img src="images/banana.jpg">
+            <h4>Banana</h4>
+            <p>12 pcs</p>
+            <div class="price">
+                <span>₹50</span>
+                <button onclick="addToCart('Banana', 50)">Add</button>
+            </div>
+        </div>
+        <div class="product-card">
+            <img src="images/orange.jpg">
+            <h4>orange</h4>
+            <p>1kg</p>
+            <div class="price">
+                <span>₹90</span>
+                <button onclick="addToCart('orange', 90)">Add</button>
+            </div>
+        </div>
+        <div class="product-card">
+            <img src="images/grapes.jpg">
+            <h4>grapes</h4>
+            <p>1kg</p>
+            <div class="price">
+                <span>₹100</span>
+                <button onclick="addToCart('grapes', 100)">Add</button>
+            </div>
+        </div>
+        <div class="product-card">
+            <img src="images/papaya.jpg">
+            <h4>papaya</h4>
+            <p>1kg</p>
+            <div class="price">
+                <span>₹70</span>
+                <button onclick="addToCart('papaya', 70)">Add</button>
+            </div>
+        </div>
+
+        <div class="product-card">
+            <img src="images/milk.jpg">
+            <h4>Milk</h4>
+            <p>500 ml</p>
+            <div class="price">
+                <span>₹30</span>
+                <button onclick="addToCart('Milk', 30)">Add</button>
+            </div>
+        </div>
+         <div class="product-card">
+            <img src="images/curd.jpg">
+            <h4>Curd</h4>
+            <p>100 ml</p>
+            <div class="price">
+                <span>₹10</span>
+                <button onclick="addToCart('Curd', 10)">Add</button>
+            </div>
+        </div>
+         <div class="product-card">
+            <img src="images/butter.jpg">
+            <h4>Butter</h4>
+            <p>500 ml</p>
+            <div class="price">
+                <span>₹50</span>
+                <button onclick="addToCart('Butter', 50)">Add</button>
+            </div>
+        </div>
+         <div class="product-card">
+            <img src="images/paneer.jpg">
+            <h4>Paneer</h4>
+            <p>500 ml</p>
+            <div class="price">
+                <span>₹80</span>
+                <button onclick="addToCart('Paneer', 80)">Add</button>
+            </div>
+        </div>
+        <div class="product-card">
+            <img src="images/cheese.jpg">
+            <h4>Cheese</h4>
+            <p>200 ml</p>
+            <div class="price">
+                <span>₹150</span>
+                <button onclick="addToCart('Cheese', 150)">Add</button>
+            </div>
+        </div>
+         
+
+        <div class="product-card">
+            <img src="images/salt.jpg">
+            <h4>salt</h4>
+            <p>1 pc</p>
+            <div class="price">
+                <span>₹15</span>
+                <button onclick="addToCart('salt',15)">Add</button>
+            </div>
+        </div>
+         <div class="product-card">
+            <img src="images/rice.jpg">
+            <h4>Rice</h4>
+            <p>1 Kg</p>
+            <div class="price">
+                <span>₹65</span>
+                <button onclick="addToCart('Rice', 65)">Add</button>
+            </div>
+        </div>
+         <div class="product-card">
+            <img src="images/sugar.jpg">
+            <h4>sugar</h4>
+            <p>1 Kg</p>
+            <div class="price">
+                <span>₹35</span>
+                <button onclick="addToCart('sugar', 35)">Add</button>
+            </div>
+        </div>
+         <div class="product-card">
+            <img src="images/cookingoil.jpg">
+            <h4>Cooking Oil(sunflower)</h4>
+            <p>1 lit</p>
+            <div class="price">
+                <span>₹120</span>
+                <button onclick="addToCart('Cooking Oil(sunflower)', 120)">Add</button>
+            </div>
+        </div>
+         <div class="product-card">
+            <img src="images/wheat.jpg">
+            <h4>Wheat Flour (Atta)</h4>
+            <p>1 Kg</p>
+            <div class="price">
+                <span>₹45</span>
+                <button onclick="addToCart('Wheat Flour (Atta)', 45)">Add</button>
+            </div>
+        </div>
+
+        <div class="product-card">
+            <img src="images/chokcolate.jpg">
+            <h4>Chocolates</h4>
+            <p>1 Pack</p>
+            <div class="price">
+                <span>₹35</span>
+                <button onclick="addToCart('Chocolates', 35)">Add</button>
+            </div>
+        </div>
+        <div class="product-card">
+            <img src="images/chips.jpg">
+            <h4>Chips</h4>
+            <p>1 Pack</p>
+            <div class="price">
+                <span>₹20</span>
+                <button onclick="addToCart('Chips', 20)">Add</button>
+            </div>
+        </div>
+        <div class="product-card">
+            <img src="images/softdrinks.jpg">
+            <h4>Soft Drinks</h4>
+            <p>1 bottle</p>
+            <div class="price">
+                <span>₹40</span>
+                <button onclick="addToCart('Soft Drinks', 40)">Add</button>
+            </div>
+        </div>
+        <div class="product-card">
+            <img src="images/biscuit.jpg">
+            <h4>Biscuits</h4>
+            <p>1 Pack</p>
+            <div class="price">
+                <span>₹50</span>
+                <button onclick="addToCart('Biscuits', 50)">Add</button>
+            </div>
+        </div>
+        <div class="product-card">
+            <img src="images/bread.jpg">
+            <h4>Bread</h4>
+            <p>1 Pack</p>
+            <div class="price">
+                <span>₹50</span>
+                <button onclick="addToCart('Bread', 50)">Add</button>
+            </div>
+        </div>
+        <div class="product-card">
+            <img src="images/rusk.jpg">
+            <h4>Rusk</h4>
+            <p>1 Pack</p>
+            <div class="price">
+                <span>₹40</span>
+                <button onclick="addToCart('Rusk', 40)">Add</button>
+            </div>
+        </div>
+        <div class="product-card">
+            <img src="images/cornflake.jpg">
+            <h4>Cornflakes</h4>
+            <p>1 Pack</p>
+            <div class="price">
+                <span>₹80</span>
+                <button onclick="addToCart('Cornflakes', 80)">Add</button>
+            </div>
+        </div>
+        <div class="product-card">
+            <img src="images/oats.jpg">
+            <h4>Oats</h4>
+            <p>1 Pack</p>
+            <div class="price">
+                <span>₹90</span>
+                <button onclick="addToCart('Oats', 90)">Add</button>
+            </div>
+        </div>
+
+    </section>
+
+   
+    <footer>
+        © 2026 FarmPick. Freshness You Can Trust.
+    </footer>
+
+    
+<div class="chat-btn" onclick="toggleChat()">💬</div>
+
+
+<div class="chat-box" id="chatBox">
+    <div class="chat-header">
+        FarmPick Support
+        <span onclick="toggleChat()">✖</span>
+    </div>
+
+    <div class="chat-body" id="chatBody">
+        <div class="msg bot">Hi 👋 How can I help you?</div>
+    </div>
+
+    <div class="chat-input">
+        <input type="text" id="chatInput" placeholder="Type your message...">
+        <button onclick="sendMessage()">Send</button>
+    </div>
+</div>
+
+    
+    <script src="script.js"></script>
+</body>
+</html>

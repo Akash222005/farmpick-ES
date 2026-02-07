@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>FarmPick – Fresh Groceries Delivered</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+
+
+   
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <header>
+    <div class="logo">Farm<span>Pick</span></div>
+<nav>
+    <a href="index.html">Home</a>
+    <a href="products.html">Products</a>
+
+   
+    <a href="cart.html" class="cart-link">
+        Cart <span id="cartCount" class="cart-badge">0</span>
+    </a>
+
+   
+    <a href="orders.html" id="ordersLink" style="display:none;">
+        My Orders
+    </a>
+</nav>
+
+
+    <div id="userBox"></div>
+</header>
+
+
+    
+    <section class="hero">
+        <div class="hero-text">
+            <h1>Fresh Groceries <span>Delivered</span><br>in Minutes</h1>
+            <p>
+                Farm-fresh vegetables, fruits, dairy & daily essentials delivered
+                straight to your doorstep.
+            </p>
+           
+        </div>
+
+        <div class="hero-img">
+            <img src="images/hero-img.jpg" alt="Groceries">
+        </div>
+    </section>
+
+    
+    <section class="section">
+        <h2>Shop by Category</h2>
+
+        <div class="categories">
+            <div class="category-card" onclick="goToCategory('vegetables')">
+                <img src="images/vegetables .png" alt="Vegetables">
+                <h4>Vegetables</h4>
+            </div>
+
+            <div class="category-card" onclick="goToCategory('fruits')">
+                <img src="images/fruits.png" alt="Fruits">
+                <h4>Fruits</h4>
+            </div>
+
+            <div class="category-card" onclick="goToCategory('dairy')">
+                <img src="images/dairy .png" alt="Dairy">
+                <h4>Dairy</h4>
+            </div>
+
+            <div class="category-card" onclick="goToCategory('groceries')">
+                <img src="images/grocery .png" alt="Groceries">
+                <h4>Groceries</h4>
+            </div>
+
+            <div class="category-card" onclick="goToCategory('snacks')">
+                <img src="images/snacks -bevaerges.png" alt="Snacks & Beverages">
+                <h4>Snacks & Beverages</h4>
+            </div>
+            <div class="category-card" onclick="goToCategory('Bakery')">
+                <img src="images/bakery .png" alt="Bakery">
+                <h4>Bakery</h4>
+            </div>
+        </div>
+    </section>
+
+    
+    <footer>
+        © 2026 FarmPick. Freshness You Can Trust.
+    </footer>
+
+    
+    >
+<div class="chat-btn" onclick="toggleChat()">💬</div>
+
+
+<div class="chat-box" id="chatBox">
+    <div class="chat-header">
+        FarmPick Support
+        <span onclick="toggleChat()">✖</span>
+    </div>
+
+    <div class="chat-body" id="chatBody">
+        <div class="msg bot">Hi 👋 How can I help you?</div>
+    </div>
+
+    <div class="chat-input">
+        <input type="text" id="chatInput" placeholder="Type your message...">
+        <button onclick="sendMessage()">Send</button>
+    </div>
+</div>
+
+    
+    <script src="script.js"></script>
+
+
+</body>
+</html>

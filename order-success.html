@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Order Successful – FarmPick</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+
+
+    
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body onload="requireLogin(); clearCartAfterOrder(); loadOrderTotal();">
+
+   
+    <header>
+    <div class="logo">Farm<span>Pick</span></div>
+
+    <nav>
+    <a href="index.html">Home</a>
+    <a href="products.html">Products</a>
+
+    
+    <a href="cart.html" class="cart-link">
+        Cart <span id="cartCount" class="cart-badge">0</span>
+    </a>
+
+    
+    <a href="orders.html" id="ordersLink" style="display:none;">
+        My Orders
+    </a>
+</nav>
+
+
+    <div id="userBox"></div>
+</header>
+
+       
+        <div id="userBox"></div>
+    </header>
+
+   
+    <div class="success-container">
+
+        <div class="check-icon">✓</div>
+
+        <h2>Order Placed Successfully!</h2>
+        <p>
+            Thank you for shopping with FarmPick.  
+            Your groceries will be delivered shortly 🚚
+        </p>
+
+        <div class="order-info">
+            <div>
+                <span>Order ID</span>
+                <span>#FP10245</span>
+            </div>
+            <div>
+                <span>Payment Method</span>
+                <span id="orderPayment">Cash on Delivery</span>
+            </div>
+            <div>
+                <span>Total Amount</span>
+                <span>₹<span id="orderTotal">0</span></span>
+            </div>
+            <div>
+                <span>Delivery Time</span>
+                <span>30 – 45 mins</span>
+            </div>
+        </div>
+
+       <div class="success-actions">
+    <a href="orders.html" class="btn-outline">View Orders</a>
+    <a href="products.html" class="btn-primary">Continue Shopping</a>
+</div>
+
+
+    
+
+    <footer>
+        © 2026 FarmPick. Freshness You Can Trust.
+    </footer>
+    </div>
+
+    
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Orders – FarmPick</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+
+
+    
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body onload="requireLogin()">
+
+    
+    <header>
+    <div class="logo">Farm<span>Pick</span></div>
+
+    <nav>
+    <a href="index.html">Home</a>
+    <a href="products.html">Products</a>
+
+    
+    <a href="cart.html" class="cart-link">
+        Cart <span id="cartCount" class="cart-badge">0</span>
+    </a>
+
+    
+    <a href="orders.html" id="ordersLink" style="display:none;">
+        My Orders
+    </a>
+</nav>
+
+
+    <div id="userBox"></div>
+</header>
+
+
+    
+    <div class="orders-container">
+        <h2>My Orders</h2>
+
+        
+        <div class="order-card">
+            <div class="order-top">
+                <div class="order-id">Order ID: #FP10245</div>
+                <div class="status delivered">Delivered</div>
+            </div>
+
+            <div class="order-details">
+                <div>
+                    <span>Date</span>
+                    <span>02 Feb 2026</span>
+                </div>
+                <div>
+                    <span>Total Amount</span>
+                    <span>₹300</span>
+                </div>
+                <div>
+                    <span>Payment</span>
+                    <span>Cash on Delivery</span>
+                </div>
+            </div>
+
+            <div class="order-actions">
+                <a href="order-details.html" class="btn-outline">View Details</a>
+                <a href="products.html" class="btn-primary">Reorder</a>
+            </div>
+        </div>
+
+        
+        <div class="order-card">
+            <div class="order-top">
+                <div class="order-id">Order ID: #FP10212</div>
+                <div class="status processing">Processing</div>
+            </div>
+
+            <div class="order-details">
+                <div>
+                    <span>Date</span>
+                    <span>01 Feb 2026</span>
+                </div>
+                <div>
+                    <span>Total Amount</span>
+                    <span>₹180</span>
+                </div>
+                <div>
+                    <span>Payment</span>
+                    <span>UPI</span>
+                </div>
+            </div>
+
+            <div class="order-actions">
+                <a href="#" class="btn-outline">Track Order</a>
+            </div>
+        </div>
+
+        
+   
+
+    <footer>
+        © 2026 FarmPick. Freshness You Can Trust.
+    </footer>
+   
+<div class="chat-btn" onclick="toggleChat()">💬</div>
+
+
+<div class="chat-box" id="chatBox">
+    <div class="chat-header">
+        FarmPick Support
+        <span onclick="toggleChat()">✖</span>
+    </div>
+
+    <div class="chat-body" id="chatBody">
+        <div class="msg bot">Hi 👋 How can I help you?</div>
+    </div>
+
+    <div class="chat-input">
+        <input type="text" id="chatInput" placeholder="Type your message...">
+        <button onclick="sendMessage()">Send</button>
+    </div>
+</div>
+
+    
+    <script src="script.js"></script>
+</body>
+</html>
