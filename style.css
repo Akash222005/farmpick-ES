@@ -1553,5 +1553,49 @@ nav a {
     transform: scale(0.98);
 }
 
+.footer {
+  background: #0f5132;
+  color: #fff;
+  padding: 40px 20px 10px;
+}
+
+.footer-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 30px;
+}
+
+.footer-box h3, .footer-box h4 {
+  margin-bottom: 10px;
+}
+
+.footer-box ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-box ul li {
+  margin-bottom: 6px;
+}
+
+.footer-box a {
+  color: #fff;
+  text-decoration: none;
+}
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 20px;
+  font-size: 14px;
+  opacity: 0.8;
+}
+.chat-icon {
+  position: absolute;
+  right: 20px;
+  bottom: 20px;
+}
+.footer {
+  position: relative;
+}
 
 
