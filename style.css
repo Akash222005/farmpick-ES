@@ -1527,8 +1527,8 @@ nav a {
     margin-top: 18px;
     padding: 14px 0;
 
-    background: linear-gradient(135deg, #16c60c, #0aad0a);
-    color: #fff;
+    background: linear-gradient(135deg, #e6f4ea, #d0ebd7);
+    color: #1f7a4f;
 
     border: none;
     border-radius: 12px;
@@ -1539,63 +1539,115 @@ nav a {
 
     cursor: pointer;
     transition: all 0.25s ease;
-    box-shadow: 0 6px 18px rgba(10, 173, 10, 0.35);
+    box-shadow: 0 6px 18px rgba(31, 122, 79, 0.25);
 }
 
-
 .place-order-btn:hover {
-    background: linear-gradient(135deg, #0aad0a, #089208);
+    background: linear-gradient(135deg, #cfeedd, #b7e4c7);
     transform: translateY(-2px);
-    box-shadow: 0 10px 22px rgba(10, 173, 10, 0.45);
+    box-shadow: 0 10px 22px rgba(31, 122, 79, 0.35);
 }
 
 .place-order-btn:active {
     transform: scale(0.98);
 }
 
+/* ---------- FOOTER ---------- */
+
 .footer {
-  background: #0f5132;
-  color: #fff;
-  padding: 40px 20px 10px;
+    background: linear-gradient(135deg, #f1f8f5, #dcedc8);
+    color: #1f7a4f;
+    padding: 40px 20px 10px;
+    position: relative;
 }
 
 .footer-container {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-  gap: 30px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 30px;
 }
 
-.footer-box h3, .footer-box h4 {
-  margin-bottom: 10px;
+.footer-box h3,
+.footer-box h4 {
+    margin-bottom: 10px;
+    color: #1b5e20;
 }
 
 .footer-box ul {
-  list-style: none;
-  padding: 0;
+    list-style: none;
+    padding: 0;
 }
 
 .footer-box ul li {
-  margin-bottom: 6px;
+    margin-bottom: 6px;
+    color: #2e7d32;
 }
 
 .footer-box a {
-  color: #fff;
-  text-decoration: none;
+    color: #2e7d32;
+    text-decoration: none;
 }
 
 .footer-bottom {
-  text-align: center;
-  margin-top: 20px;
-  font-size: 14px;
-  opacity: 0.8;
+    text-align: center;
+    margin-top: 20px;
+    font-size: 14px;
+    color: #388e3c;
+    opacity: 0.9;
 }
+
 .chat-icon {
-  position: absolute;
-  right: 20px;
-  bottom: 20px;
-}
-.footer {
-  position: relative;
+    position: absolute;
+    right: 20px;
+    bottom: 20px;
 }
 
+.reviews-section {
+  padding: 50px 20px;
+  background: #f8f9fa;
+  text-align: center;
+}
 
+.reviews-box {
+  background: #fff;
+  padding: 20px;
+  margin: 15px auto;
+  max-width: 400px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+}
+.about-wrapper {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.about-wrapper h2 {
+  color: #1b5e20;
+  margin-bottom: 30px;
+}
+
+.about-card {
+  background: #ffffff;
+  max-width: 650px;
+  margin: 0 auto;
+  padding: 30px 25px;
+  border-radius: 16px;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.08);
+}
+
+.about-card p {
+  color: #555;
+  font-size: 16px;
+  line-height: 1.6;
+  margin-bottom: 14px;
+}
+
+.about-points {
+  margin-top: 18px;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  font-weight: 600;
+  color: #2e7d32;
+}
